@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - MySplit Recovery</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Check for saved theme preference, default to dark (no class)
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') {
+            document.documentElement.classList.add('light-mode');
+        }
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo"><a href="index.html" style="color: inherit;">MySplit <span>Recovery</span></a></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="support.html" class="active">Support</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        style="display: none;">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <div style="text-align: center; margin-bottom: 48px;">
+            <h1>Contact Support</h1>
+            <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+                We're here to help. If you have any questions, feedback, or issues with MySplit Recovery, please reach
+                out.
+            </p>
+        </div>
+
+        <div style="max-width: 600px; margin: 0 auto;">
+            <div class="card" style="text-align: center;">
+                <h3 style="margin-bottom: 16px;">Email Us</h3>
+                <p>For all inquiries, please email us directly at:</p>
+                <a href="mailto:alex.appfeedback@gmail.com"
+                    style="font-size: 1.25rem; font-weight: 600; color: var(--primary-dark);">alex.appfeedback@gmail.com</a>
+            </div>
+
+            <div style="margin-top: 32px;">
+                <h2>Frequently Asked Questions</h2>
+
+                <div style="margin-bottom: 24px;">
+                    <h3 style="font-size: 1.1rem; margin-bottom: 8px;">Where is my data stored?</h3>
+                    <p style="color: var(--text-secondary);">All your workout and recovery data is stored 100% locally
+                        on your iPhone and Apple Watch. We do not have any servers and cannot access your data.</p>
+                </div>
+
+                <div style="margin-bottom: 24px;">
+                    <h3 style="font-size: 1.1rem; margin-bottom: 8px;">How do I delete my data?</h3>
+                    <p style="color: var(--text-secondary);">You can delete all your data instantly within the app by
+                        going to Settings → Data & Privacy → Clear All Data.</p>
+                </div>
+
+                <div style="margin-bottom: 24px;">
+                    <h3 style="font-size: 1.1rem; margin-bottom: 8px;">Does the app write to Apple Health?</h3>
+                    <p style="color: var(--text-secondary);">MySplit Recovery primarily reads data to calculate
+                        recovery. However, if you use the manual sleep logging feature, the app will write sleep
+                        analysis data to Apple Health.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="support.html">Support</a>
+            </div>
+            <p>&copy; 2026 MySplit Recovery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        const sunIcon = document.querySelector('.sun-icon');
+        const moonIcon = document.querySelector('.moon-icon');
+
+        function updateIcons(isLight) {
+            if (isLight) {
+                sunIcon.style.display = 'none';
+                moonIcon.style.display = 'block';
+            } else {
+                sunIcon.style.display = 'block';
+                moonIcon.style.display = 'none';
+            }
+        }
+
+        // Initialize icons based on current state
+        updateIcons(htmlElement.classList.contains('light-mode'));
+
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('light-mode');
+            const isLight = htmlElement.classList.contains('light-mode');
+
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+            updateIcons(isLight);
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - MySplit Recovery</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Check for saved theme preference, default to dark (no class)
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') {
+            document.documentElement.classList.add('light-mode');
+        }
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo"><a href="index.html" style="color: inherit;">MySplit <span>Recovery</span></a></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        style="display: none;">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section legal-content">
+        <h1>Privacy Policy</h1>
+        <p class="last-updated">Last Updated: January 2026</p>
+
+        <p>This Privacy Policy is a legal agreement between MySplit Recovery and you regarding the protection of your
+            personal information. By using MySplit Recovery, you agree to the terms of this Privacy Policy.</p>
+
+        <section class="card" style="margin: 32px 0;">
+            <h3 style="margin-bottom: 16px;">Summary</h3>
+            <ul style="list-style: none;">
+                <li style="margin-bottom: 8px;">📱 <strong>On-Device Only:</strong> All data stays on your iPhone and
+                    Apple Watch.</li>
+                <li style="margin-bottom: 8px;">🛡️ <strong>No Analytics:</strong> We don't track you or collect any
+                    usage data.</li>
+                <li style="margin-bottom: 0;">🔒 <strong>No Servers:</strong> Your data is never uploaded to our
+                    servers.</li>
+            </ul>
+        </section>
+
+        <h2>Data We Store (On-Device Only)</h2>
+        <p>We store the following data locally on your device to provide the app&#39;s core functionality:</p>
+        <ul>
+            <li>Workout data (muscles worked, dates, intensity levels)</li>
+            <li>Training preferences (goals, experience level, injury status)</li>
+            <li>Recovery feedback and patterns</li>
+            <li>Notification settings</li>
+        </ul>
+        <p>All data is stored locally on your iPhone using standard iOS storage. We do not have access to this data.</p>
+
+        <h2>Third-Party Services</h2>
+        <p>MySplit Recovery integrates with the following Apple services:</p>
+
+        <h3>Apple HealthKit</h3>
+        <p>With your permission, we read sleep duration, heart rate variability, and workout sessions to enhance
+            recovery estimates. We only write data to Apple Health if you explicitly use the manual sleep logging
+            feature.</p>
+
+        <h3>Apple WatchConnectivity</h3>
+        <p>If you use the Apple Watch app, data syncs between devices using Apple's secure framework. This data never
+            leaves your devices.</p>
+
+        <h3>Apple iCloud</h3>
+        <p>In future versions, we may offer optional iCloud sync for backup and cross-device sync. This will use Apple's
+            encrypted iCloud infrastructure.</p>
+
+        <h2>Information Security</h2>
+        <p>We implement reasonable security measures by leveraging iOS built-in security features. All data remains on
+            your device and is protected by your device passcode and Face ID/Touch ID.</p>
+        <p>However, no method of storage is 100% secure.</p>
+
+        <h2>Data Deletion</h2>
+        <p>You can delete all your data at any time directly within the app:</p>
+        <p><strong>Settings → Data & Privacy → Clear All Data</strong></p>
+        <p>This permanently removes all workout history, recovery feedback, and preferences from your device.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Continued use of MySplit Recovery after changes
+            constitutes acceptance of the revised policy. We encourage you to review this page periodically.</p>
+
+        <h2>Contact</h2>
+        <p>If you have questions about this Privacy Policy, contact us at:</p>
+        <p><a href="mailto:alex.appfeedback@gmail.com">alex.appfeedback@gmail.com</a></p>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="links" style="margin-bottom: 16px;">
+                <a href="index.html">Home</a>
+                <a href="terms.html">Terms</a>
+                <a href="support.html">Support</a>
+            </div>
+            <p>&copy; 2026 MySplit Recovery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        const sunIcon = document.querySelector('.sun-icon');
+        const moonIcon = document.querySelector('.moon-icon');
+
+        function updateIcons(isLight) {
+            if (isLight) {
+                sunIcon.style.display = 'none';
+                moonIcon.style.display = 'block';
+            } else {
+                sunIcon.style.display = 'block';
+                moonIcon.style.display = 'none';
+            }
+        }
+
+        // Initialize icons based on current state
+        updateIcons(htmlElement.classList.contains('light-mode'));
+
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('light-mode');
+            const isLight = htmlElement.classList.contains('light-mode');
+
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+            updateIcons(isLight);
+        });
+    </script>
+</body>
+
+</html>

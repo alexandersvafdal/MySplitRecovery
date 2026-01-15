@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySplit Recovery - Train Smarter, Stay Private</title>
+    <meta name="description"
+        content="MySplit Recovery helps you optimize your muscle recovery and training split. 100% private, on-device data.">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Check for saved theme preference, default to dark (no class)
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') {
+            document.documentElement.classList.add('light-mode');
+        }
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">MySplit <span>Recovery</span></div>
+            <nav>
+                <ul>
+                    <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        style="display: none;">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section hero" style="text-align: center;">
+            <div class="container">
+                <h1>Optimize Your Training Split</h1>
+                <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 32px auto;">
+                    MySplit Recovery tracks your muscle recovery in real-time, helping you avoid overtraining and
+                    maximize gains.
+                    See exactly which muscle groups are ready, need more rest, or are sore—so every workout is perfectly
+                    timed.
+                </p>
+                <!-- Placeholder for App Store Badge or Download Button -->
+                <a href="#" class="btn btn-primary">Download on the App Store</a>
+
+                <div style="margin-top: 64px;">
+                    <!-- Placeholder for App Screenshot -->
+                    <div
+                        style="width: 100%; max-width: 300px; height: 600px; background-color: var(--surface-color); border-radius: 40px; border: 8px solid var(--border-color); margin: 0 auto; display: flex; align-items: center; justify-content: center; color: var(--text-tertiary);">
+                        App Screenshot
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section features" style="background-color: var(--surface-color);">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 48px;">Why MySplit Recovery?</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px;">
+                    <!-- Smart Recovery Tracking -->
+                    <div class="card">
+                        <h3>Smart Recovery Tracking</h3>
+                        <ul style="padding-left: 20px; margin-top: 16px; color: var(--text-secondary);">
+                            <li>Track all 13 major muscle groups individually</li>
+                            <li>Recovery algorithms adapt to your training intensity</li>
+                            <li>Get personalized rest recommendations based on your fitness level</li>
+                            <li>Visual muscle grid shows recovery status at a glance</li>
+                        </ul>
+                    </div>
+
+                    <!-- Training Split Balance -->
+                    <div class="card">
+                        <h3>Training Split Balance</h3>
+                        <ul style="padding-left: 20px; margin-top: 16px; color: var(--text-secondary);">
+                            <li>Monitor your Push/Pull/Legs distribution</li>
+                            <li>Track muscle frequency to avoid imbalances</li>
+                            <li>See which muscle groups are neglected or overtrained</li>
+                            <li>Stay balanced across your training split</li>
+                        </ul>
+                    </div>
+
+                    <!-- Effortless Workout Logging -->
+                    <div class="card">
+                        <h3>Effortless Workout Logging</h3>
+                        <ul style="padding-left: 20px; margin-top: 16px; color: var(--text-secondary);">
+                            <li>Quick-log with preset templates (Push/Pull/Legs, Upper/Lower, Full Body)</li>
+                            <li>Auto-import workouts from Apple Watch</li>
+                            <li>Tag muscles to your Apple Watch workouts</li>
+                            <li>Auto-calculated intensity based on Apple Watch metrics</li>
+                        </ul>
+                    </div>
+
+                    <!-- Compare Workouts -->
+                    <div class="card">
+                        <h3>Compare Workouts</h3>
+                        <ul style="padding-left: 20px; margin-top: 16px; color: var(--text-secondary);">
+                            <li>Compare up to 3 workouts side-by-side</li>
+                            <li>See duration, calories, heart rate across sessions</li>
+                            <li>Track progress whether muscles are tagged or not</li>
+                        </ul>
+                    </div>
+
+                    <!-- Pro Insights -->
+                    <div class="card">
+                        <h3>Pro Insights (MySplit Recovery Pro)</h3>
+                        <ul style="padding-left: 20px; margin-top: 16px; color: var(--text-secondary);">
+                            <li>Unlimited workout history</li>
+                            <li>Rest day predictions</li>
+                            <li>Muscle frequency heatmap</li>
+                            <li>Recovery speed tracking</li>
+                            <li>Sleep impact analysis</li>
+                            <li>Training calendar overview</li>
+                            <li>Custom recovery settings per muscle</li>
+                        </ul>
+                    </div>
+
+                    <!-- Apple Watch Companion -->
+                    <div class="card">
+                        <h3>Apple Watch Companion</h3>
+                        <ul style="padding-left: 20px; margin-top: 16px; color: var(--text-secondary);">
+                            <li>Log workouts directly from your wrist</li>
+                            <li>See today's recovery status and suggested focus</li>
+                            <li>Quick muscle tagging after workouts</li>
+                            <li>Automatic workout intensity scoring</li>
+                        </ul>
+                    </div>
+
+                    <!-- Smart Notifications -->
+                    <div class="card">
+                        <h3>Smart Notifications</h3>
+                        <ul style="padding-left: 20px; margin-top: 16px; color: var(--text-secondary);">
+                            <li>Apple Watch workout complete prompts to log muscles</li>
+                            <li>Weekly training summaries</li>
+                            <li>Customizable reminder times</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="support.html">Support</a>
+            </div>
+            <p>&copy; 2026 MySplit Recovery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        const sunIcon = document.querySelector('.sun-icon');
+        const moonIcon = document.querySelector('.moon-icon');
+
+        function updateIcons(isLight) {
+            if (isLight) {
+                sunIcon.style.display = 'none';
+                moonIcon.style.display = 'block';
+            } else {
+                sunIcon.style.display = 'block';
+                moonIcon.style.display = 'none';
+            }
+        }
+
+        // Initialize icons based on current state
+        updateIcons(htmlElement.classList.contains('light-mode'));
+
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('light-mode');
+            const isLight = htmlElement.classList.contains('light-mode');
+
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+            updateIcons(isLight);
+        });
+    </script>
+</body>
+
+</html>
